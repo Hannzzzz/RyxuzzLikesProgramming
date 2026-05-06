@@ -1,12 +1,34 @@
-# Hello! I'm Ryxuzz (or you can call me Han/Ryx)
+# Hi, I'm Ryxuzz 👋
 
-I'm just your ordinary Tech-Lover guy that loves trying to make new and useful Programs, Websites, etc.
+I'm a tech enthusiast who enjoys building useful programs and exploring new technologies.
 
-Unfortunately, i dont really have any portfolio website just yet. But i sure will make one soon!!!
+## 🚀 About Me
+- 💻 Love building apps, websites, and tools
+- 📚 Currently learning: Programming & Software Development
+- 🎯 Goal: Build solid projects for my portfolio
 
 ---
 
+## 📈 GitHub Stats
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RyxuzzLikesProgramming&show_icons=true&theme=transparent" height="160" alt="github stats">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=RyxuzzLikesProgramming&theme=transparent&date_format=j%20M%5B%20Y%5D&mode=weekly" height="160" alt="streak stats">
+
+<img src="https://github-readme-stats.vercel.app/api?username=RyxuzzLikesProgramming&show_icons=true&theme=tokyonight" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=RyxuzzLikesProgramming&theme=tokyonight" height="165"/>
+
 </div>
+
+---
+
+## 🔥 Top Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyxuzzLikesProgramming&layout=compact&theme=tokyonight"/>
+
+</div>
+
+---
+
+_"Still learning, still building."_
