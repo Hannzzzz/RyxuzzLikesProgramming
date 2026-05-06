@@ -13,9 +13,9 @@ I'm a tech enthusiast who enjoys building useful programs and exploring new tech
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RyxuzzLikesProgramming&show_icons=true&theme=tokyonight" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Hannzzzz&show_icons=true&theme=tokyonight" height="165"/>
 
-<img src="https://streak-stats.demolab.com?user=RyxuzzLikesProgramming&theme=tokyonight" height="165"/>
+<img src="https://streak-stats.demolab.com?user=Hannzzzz&theme=tokyonight" height="165"/>
 
 </div>
 
@@ -25,7 +25,7 @@ I'm a tech enthusiast who enjoys building useful programs and exploring new tech
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyxuzzLikesProgramming&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hannzzzz&layout=compact&theme=tokyonight"/>
 
 </div>
 
