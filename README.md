@@ -25,7 +25,7 @@ I'm a tech enthusiast who enjoys building useful programs and exploring new tech
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=RyxuzzLikesProgramming&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Hannzzzz&layout=compact&theme=tokyonight" />
 
 </div>
 
